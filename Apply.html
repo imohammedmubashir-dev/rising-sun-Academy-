@@ -1,0 +1,205 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rising Sun Academy | Application Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      text-align: center;
+      color: #b45309;
+    }
+    p.note {
+      text-align: center;
+      font-size: 14px;
+      color: #555;
+    }
+    fieldset {
+      border: 1px solid #ddd;
+      margin-bottom: 20px;
+      padding: 15px;
+      border-radius: 5px;
+    }
+    legend {
+      font-weight: bold;
+      color: #333;
+      padding: 0 8px;
+    }
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: 600;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    textarea {
+      resize: vertical;
+    }
+    .row {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .row .col {
+      flex: 1;
+      min-width: 250px;
+    }
+    .checkbox-group {
+      margin-top: 10px;
+    }
+    .checkbox-group label {
+      font-weight: normal;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .submit-btn {
+      background: #b45309;
+      color: #fff;
+      border: none;
+      padding: 14px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 20px;
+    }
+    .submit-btn:hover {
+      background: #92400e;
+    }
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 13px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Rising Sun Academy</h1>
+    <h2>Student Application Form</h2>
+    <p class="note">Please complete this form carefully. All information provided should be accurate.</p><form action="#" method="post">
+  <!-- Student Information -->
+  <fieldset>
+    <legend>Student Information</legend>
+    <div class="row">
+      <div class="col">
+        <label for="surname">Surname</label>
+        <input type="text" id="surname" name="surname" required />
+      </div>
+      <div class="col">
+        <label for="otherNames">Other Names</label>
+        <input type="text" id="otherNames" name="otherNames" required />
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" required />
+      </div>
+      <div class="col">
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender" required>
+          <option value="">-- Select --</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+        </select>
+      </div>
+    </div>
+
+    <label for="nationality">Nationality</label>
+    <input type="text" id="nationality" name="nationality" value="Ghanaian" />
+
+    <label for="classApplying">Class Applying For</label>
+    <select id="classApplying" name="classApplying" required>
+      <option value="">-- Select Class --</option>
+      <option>Creche</option>
+      <option>Nursery 1</option>
+      <option>Nursery 2</option>
+      <option>Nursery 3</option>
+      <option>Nursery 4</option>
+      <option>Basic 1</option>
+      <option>Basic 2</option>
+      <option>Basic 3</option>
+      <option>Basic 4</option>
+      <option>Basic 5</option>
+      <option>Basic 6</option>
+      <option>Basic 7</option>
+      <option>Basic 8</option>
+      <option>Basic 9</option>
+    </select>
+  </fieldset>
+
+  <!-- Parent / Guardian Information -->
+  <fieldset>
+    <legend>Parent / Guardian Information</legend>
+    <label for="guardianName">Full Name</label>
+    <input type="text" id="guardianName" name="guardianName" required />
+
+    <label for="relationship">Relationship to Student</label>
+    <input type="text" id="relationship" name="relationship" required />
+
+    <div class="row">
+      <div class="col">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required />
+      </div>
+      <div class="col">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" />
+      </div>
+    </div>
+
+    <label for="address">Residential Address</label>
+    <textarea id="address" name="address" rows="3" required></textarea>
+  </fieldset>
+
+  <!-- Medical Information -->
+  <fieldset>
+    <legend>Medical Information</legend>
+    <label for="medical">Any medical condition or allergy?</label>
+    <textarea id="medical" name="medical" rows="3" placeholder="If yes, please specify. If none, write 'None'."></textarea>
+  </fieldset>
+
+  <!-- Declaration -->
+  <fieldset>
+    <legend>Declaration</legend>
+    <div class="checkbox-group">
+      <label>
+        <input type="checkbox" required />
+        I declare that the information provided above is true and correct to the best of my knowledge.
+      </label>
+    </div>
+  </fieldset>
+
+  <button type="submit" class="submit-btn">Submit Application</button>
+</form>
+
+<footer>
+  <p>&copy; 2026 Rising Sun Academy. All Rights Reserved.</p>
+</footer>
+
+  </div>
+</body>
+</html>
